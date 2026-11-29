@@ -1,0 +1,10 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": "#minecraft:is_overworld",
+  "features": [
+    "lemonoredistributiontweaks:extra_coal",
+    "lemonoredistributiontweaks:extra_iron",
+    "lemonoredistributiontweaks:extra_redstone"
+  ],
+  "step": "underground_ores"
+}
