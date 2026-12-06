@@ -1,0 +1,8 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": "#minecraft:is_nether",
+  "features": [
+    "lemonoredistributiontweaks:extra_ancient_debris"
+  ],
+  "step": "underground_decoration"
+}

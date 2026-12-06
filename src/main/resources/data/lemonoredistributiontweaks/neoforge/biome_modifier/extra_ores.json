@@ -4,7 +4,8 @@
   "features": [
     "lemonoredistributiontweaks:extra_coal",
     "lemonoredistributiontweaks:extra_iron",
-    "lemonoredistributiontweaks:extra_redstone"
+    "lemonoredistributiontweaks:extra_redstone",
+    "lemonoredistributiontweaks:extra_diamond"
   ],
   "step": "underground_ores"
 }
